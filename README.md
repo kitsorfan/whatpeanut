@@ -1,8 +1,13 @@
-# whatPeanut? 🥜
+<img width="1200" height="630" alt="og" src="https://github.com/user-attachments/assets/5f677921-81c2-42fe-b7ec-c487b1cabfd1" /># whatPeanut? 🥜
 
 Shell or no shell? You're in the supermarket. One bag has 400 g of peanuts in the shell, another has 600 g already shelled, and the prices differ. Which one gives you more actual nut per euro?
 
 Type in the price and weight of each pack. The app tells you the winner, how much cheaper it is, and the price at which the other pack would tie.
+
+
+<img width="1200" height="630" alt="og" src="https://github.com/user-attachments/assets/c89fc3de-02ff-465f-a0a3-db356ced27e9" />
+
+
 
 ## The formula
 
